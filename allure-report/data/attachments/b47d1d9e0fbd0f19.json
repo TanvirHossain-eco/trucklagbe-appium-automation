@@ -1,0 +1,4 @@
+{
+  "using": "xpath",
+  "value": "//android.widget.TextView[@text=\"7 Feet 1 Ton (Covered)\"]"
+}

@@ -1,0 +1,1 @@
+stale element reference: WebDriverError: androidx.test.uiautomator.StaleObjectException when running "element/00000000-0000-0161-ffff-ffff0000022a/displayed" with method "GET"

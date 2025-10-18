@@ -1,0 +1,1 @@
+stale element reference: WebDriverError: The element 'By.id: com.google.android.gms:id/account_display_name' does not exist in DOM anymore when running "element/00000000-0000-0161-ffff-ffff0000022a/displayed" with method "GET"

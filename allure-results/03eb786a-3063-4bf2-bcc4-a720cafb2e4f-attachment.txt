@@ -1,0 +1,1 @@
+stale element reference: WebDriverError: The element 'By.id: com.android.permissioncontroller:id/permission_deny_button' is not linked to the same object in DOM anymore when running "element/00000000-0000-00c9-ffff-ffff0000037b/displayed" with method "GET"
